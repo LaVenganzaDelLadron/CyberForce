@@ -1,0 +1,1 @@
+-isystem "C:/vcpkg/packages/nlohmann-json_x86-mingw-static/include" -isystem "C:/vcpkg/packages/curl_x86-mingw-static/include"

@@ -1,0 +1,3 @@
+"C:\Program Files\JetBrains\CLion 2025.2.4\bin\cmake\win\x64\bin\cmake.exe" -E rm -f CMakeFiles\CyberForce.dir/objects.a
+C:\Users\Admin\Downloads\i686-15.2.0-release-mcf-dwarf-ucrt-rt_v13-rev0\mingw32\bin\ar.exe qc CMakeFiles\CyberForce.dir/objects.a @CMakeFiles\CyberForce.dir\objects1.rsp
+C:\Users\Admin\Downloads\i686-15.2.0-release-mcf-dwarf-ucrt-rt_v13-rev0\mingw32\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\CyberForce.dir/objects.a -Wl,--no-whole-archive -o CyberForce.exe -Wl,--out-implib,libCyberForce.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\CyberForce.dir\linkLibs.rsp

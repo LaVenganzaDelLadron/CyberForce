@@ -1,0 +1,1 @@
+ "C:/vcpkg/packages/curl_x86-mingw-static/debug/lib/libcurl-d.a" -lbcrypt -ladvapi32 -lcrypt32 -lsecur32 -liphlpapi "C:/vcpkg/installed/x86-mingw-static/debug/lib/libzlibd.a" -lws2_32 -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 
