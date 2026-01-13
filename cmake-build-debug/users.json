@@ -3,6 +3,10 @@
         {
             "password": "password123",
             "username": "elton123"
+        },
+        {
+            "password": "epson123",
+            "username": "epson"
         }
     ]
 }

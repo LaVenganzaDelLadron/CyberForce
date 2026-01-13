@@ -12,7 +12,6 @@ class PasswordAnalyzer {
 public:
     PasswordAnalyzer();
     void analyze_password(string password);
-    void save_password(string password);
 };
 
 

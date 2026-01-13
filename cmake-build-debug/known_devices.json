@@ -1,0 +1,159 @@
+{
+  "devices": [
+    {
+      "ip": "224.0.0.22",
+      "mac": "",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "225.16.8.68",
+      "mac": "",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "239.255.255.250",
+      "mac": "",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "192.168.1.1",
+      "mac": "1c:60:d2:7e:e6:70",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "192.168.1.255",
+      "mac": "ff:ff:ff:ff:ff:ff",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "224.0.0.22",
+      "mac": "01:00:5e:00:00:16",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "224.0.0.251",
+      "mac": "01:00:5e:00:00:fb",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "224.0.0.252",
+      "mac": "01:00:5e:00:00:fc",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "239.255.255.250",
+      "mac": "01:00:5e:7f:ff:fa",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "255.255.255.255",
+      "mac": "ff:ff:ff:ff:ff:ff",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "224.0.0.22",
+      "mac": "01:00:5e:00:00:16",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "225.16.8.68",
+      "mac": "01:00:5e:10:08:44",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "224.0.0.22",
+      "mac": "01:00:5e:00:00:16",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "225.16.8.68",
+      "mac": "01:00:5e:10:08:44",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "192.168.79.255",
+      "mac": "ff:ff:ff:ff:ff:ff",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "224.0.0.22",
+      "mac": "01:00:5e:00:00:16",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "224.0.0.251",
+      "mac": "01:00:5e:00:00:fb",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "225.16.8.68",
+      "mac": "01:00:5e:10:08:44",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "239.255.255.250",
+      "mac": "01:00:5e:7f:ff:fa",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "192.168.75.255",
+      "mac": "ff:ff:ff:ff:ff:ff",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "224.0.0.22",
+      "mac": "01:00:5e:00:00:16",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "224.0.0.251",
+      "mac": "01:00:5e:00:00:fb",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "224.0.0.252",
+      "mac": "01:00:5e:00:00:fc",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "225.16.8.68",
+      "mac": "01:00:5e:10:08:44",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "239.255.255.250",
+      "mac": "01:00:5e:7f:ff:fa",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "192.168.124.255",
+      "mac": "ff:ff:ff:ff:ff:ff",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "224.0.0.22",
+      "mac": "01:00:5e:00:00:16",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "224.0.0.251",
+      "mac": "01:00:5e:00:00:fb",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "224.0.0.252",
+      "mac": "01:00:5e:00:00:fc",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "225.16.8.68",
+      "mac": "01:00:5e:10:08:44",
+      "vendor": "Unknown"
+    },
+    {
+      "ip": "239.255.255.250",
+      "mac": "01:00:5e:7f:ff:fa",
+      "vendor": "Unknown"
+    }
+  ]
+}
