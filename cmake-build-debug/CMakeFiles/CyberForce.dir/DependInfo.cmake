@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "C:/Users/Admin/Desktop/CyberForce/analyze/PasswordAnalyzer.cpp" "CMakeFiles/CyberForce.dir/analyze/PasswordAnalyzer.cpp.obj" "gcc" "CMakeFiles/CyberForce.dir/analyze/PasswordAnalyzer.cpp.obj.d"
+  "C:/Users/Admin/Desktop/CyberForce/detection/NetworkSecurityMonitor.cpp" "CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.obj" "gcc" "CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.obj.d"
   "C:/Users/Admin/Desktop/CyberForce/detection/UrlScanner.cpp" "CMakeFiles/CyberForce.dir/detection/UrlScanner.cpp.obj" "gcc" "CMakeFiles/CyberForce.dir/detection/UrlScanner.cpp.obj.d"
   "C:/Users/Admin/Desktop/CyberForce/main.cpp" "CMakeFiles/CyberForce.dir/main.cpp.obj" "gcc" "CMakeFiles/CyberForce.dir/main.cpp.obj.d"
   "C:/Users/Admin/Desktop/CyberForce/view/Authentication.cpp" "CMakeFiles/CyberForce.dir/view/Authentication.cpp.obj" "gcc" "CMakeFiles/CyberForce.dir/view/Authentication.cpp.obj.d"

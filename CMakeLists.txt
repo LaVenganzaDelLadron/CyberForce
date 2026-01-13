@@ -17,7 +17,8 @@ add_executable(CyberForce main.cpp
         view/Mainview.cpp
         view/Mainview.h
         detection/UrlScanner.cpp
-        detection/UrlScanner.cpp
+    detection/NetworkSecurityMonitor.cpp
+    detection/NetworkSecurityMonitor.h
         view/Phishing.cpp
         view/Phishing.h
         view/Authentication.cpp
@@ -30,5 +31,5 @@ add_executable(CyberForce main.cpp
         view/Password.h)
 
 if(TARGET nlohmann_json::nlohmann_json AND TARGET CURL::libcurl)
-    target_link_libraries(CyberForce PRIVATE nlohmann_json::nlohmann_json CURL::libcurl)
+    target_link_libraries(CyberForce PRIVATE nlohmann_json::nlohmann_json CURL::libcurl ws2_32 iphlpapi bcrypt)
 endif()

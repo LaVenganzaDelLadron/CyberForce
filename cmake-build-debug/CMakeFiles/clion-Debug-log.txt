@@ -1,4 +1,21 @@
 "C:\Program Files\JetBrains\CLion 2025.2.4\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug -G "MinGW Makefiles" -S C:\Users\Admin\Desktop\CyberForce -B C:\Users\Admin\Desktop\CyberForce\cmake-build-debug
--- Configuring done (1.3s)
--- Generating done (0.1s)
--- Build files have been written to: C:/Users/Admin/Desktop/CyberForce/cmake-build-debug
+-- Configuring done (0.7s)
+CMake Error at C:/vcpkg/scripts/buildsystems/vcpkg.cmake:612 (_add_executable):
+  Cannot find source file:
+
+    detection/NetworkSecurityMonitor.cpp
+
+  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm
+  .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90
+  .f95 .f03 .hip .ispc
+Call Stack (most recent call first):
+  CMakeLists.txt:14 (add_executable)
+
+
+CMake Error at C:/vcpkg/scripts/buildsystems/vcpkg.cmake:612 (_add_executable):
+  No SOURCES given to target: CyberForce
+Call Stack (most recent call first):
+  CMakeLists.txt:14 (add_executable)
+
+
+CMake Generate step failed.  Build files cannot be regenerated correctly.

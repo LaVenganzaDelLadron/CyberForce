@@ -152,6 +152,30 @@ analyze/PasswordAnalyzer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\CyberForce.dir\build.make CMakeFiles/CyberForce.dir/analyze/PasswordAnalyzer.cpp.s
 .PHONY : analyze/PasswordAnalyzer.cpp.s
 
+detection/NetworkSecurityMonitor.obj: detection/NetworkSecurityMonitor.cpp.obj
+.PHONY : detection/NetworkSecurityMonitor.obj
+
+# target to build an object file
+detection/NetworkSecurityMonitor.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\CyberForce.dir\build.make CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.obj
+.PHONY : detection/NetworkSecurityMonitor.cpp.obj
+
+detection/NetworkSecurityMonitor.i: detection/NetworkSecurityMonitor.cpp.i
+.PHONY : detection/NetworkSecurityMonitor.i
+
+# target to preprocess a source file
+detection/NetworkSecurityMonitor.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\CyberForce.dir\build.make CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.i
+.PHONY : detection/NetworkSecurityMonitor.cpp.i
+
+detection/NetworkSecurityMonitor.s: detection/NetworkSecurityMonitor.cpp.s
+.PHONY : detection/NetworkSecurityMonitor.s
+
+# target to generate assembly for a file
+detection/NetworkSecurityMonitor.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\CyberForce.dir\build.make CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.s
+.PHONY : detection/NetworkSecurityMonitor.cpp.s
+
 detection/UrlScanner.obj: detection/UrlScanner.cpp.obj
 .PHONY : detection/UrlScanner.obj
 
@@ -356,6 +380,9 @@ help:
 	@echo ... analyze/PasswordAnalyzer.obj
 	@echo ... analyze/PasswordAnalyzer.i
 	@echo ... analyze/PasswordAnalyzer.s
+	@echo ... detection/NetworkSecurityMonitor.obj
+	@echo ... detection/NetworkSecurityMonitor.i
+	@echo ... detection/NetworkSecurityMonitor.s
 	@echo ... detection/UrlScanner.obj
 	@echo ... detection/UrlScanner.i
 	@echo ... detection/UrlScanner.s

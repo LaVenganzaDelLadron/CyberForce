@@ -131,11 +131,26 @@ CMakeFiles/CyberForce.dir/detection/UrlScanner.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/CyberForce.dir/detection/UrlScanner.cpp.s"
 	C:\Users\Admin\Downloads\i686-15.2.0-release-mcf-dwarf-ucrt-rt_v13-rev0\mingw32\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Admin\Desktop\CyberForce\detection\UrlScanner.cpp -o CMakeFiles\CyberForce.dir\detection\UrlScanner.cpp.s
 
+CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.obj: CMakeFiles/CyberForce.dir/flags.make
+CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.obj: CMakeFiles/CyberForce.dir/includes_CXX.rsp
+CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.obj: C:/Users/Admin/Desktop/CyberForce/detection/NetworkSecurityMonitor.cpp
+CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.obj: CMakeFiles/CyberForce.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.obj"
+	C:\Users\Admin\Downloads\i686-15.2.0-release-mcf-dwarf-ucrt-rt_v13-rev0\mingw32\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.obj -MF CMakeFiles\CyberForce.dir\detection\NetworkSecurityMonitor.cpp.obj.d -o CMakeFiles\CyberForce.dir\detection\NetworkSecurityMonitor.cpp.obj -c C:\Users\Admin\Desktop\CyberForce\detection\NetworkSecurityMonitor.cpp
+
+CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.i"
+	C:\Users\Admin\Downloads\i686-15.2.0-release-mcf-dwarf-ucrt-rt_v13-rev0\mingw32\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Admin\Desktop\CyberForce\detection\NetworkSecurityMonitor.cpp > CMakeFiles\CyberForce.dir\detection\NetworkSecurityMonitor.cpp.i
+
+CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.s"
+	C:\Users\Admin\Downloads\i686-15.2.0-release-mcf-dwarf-ucrt-rt_v13-rev0\mingw32\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Admin\Desktop\CyberForce\detection\NetworkSecurityMonitor.cpp -o CMakeFiles\CyberForce.dir\detection\NetworkSecurityMonitor.cpp.s
+
 CMakeFiles/CyberForce.dir/view/Phishing.cpp.obj: CMakeFiles/CyberForce.dir/flags.make
 CMakeFiles/CyberForce.dir/view/Phishing.cpp.obj: CMakeFiles/CyberForce.dir/includes_CXX.rsp
 CMakeFiles/CyberForce.dir/view/Phishing.cpp.obj: C:/Users/Admin/Desktop/CyberForce/view/Phishing.cpp
 CMakeFiles/CyberForce.dir/view/Phishing.cpp.obj: CMakeFiles/CyberForce.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/CyberForce.dir/view/Phishing.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/CyberForce.dir/view/Phishing.cpp.obj"
 	C:\Users\Admin\Downloads\i686-15.2.0-release-mcf-dwarf-ucrt-rt_v13-rev0\mingw32\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/CyberForce.dir/view/Phishing.cpp.obj -MF CMakeFiles\CyberForce.dir\view\Phishing.cpp.obj.d -o CMakeFiles\CyberForce.dir\view\Phishing.cpp.obj -c C:\Users\Admin\Desktop\CyberForce\view\Phishing.cpp
 
 CMakeFiles/CyberForce.dir/view/Phishing.cpp.i: cmake_force
@@ -150,7 +165,7 @@ CMakeFiles/CyberForce.dir/view/Authentication.cpp.obj: CMakeFiles/CyberForce.dir
 CMakeFiles/CyberForce.dir/view/Authentication.cpp.obj: CMakeFiles/CyberForce.dir/includes_CXX.rsp
 CMakeFiles/CyberForce.dir/view/Authentication.cpp.obj: C:/Users/Admin/Desktop/CyberForce/view/Authentication.cpp
 CMakeFiles/CyberForce.dir/view/Authentication.cpp.obj: CMakeFiles/CyberForce.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/CyberForce.dir/view/Authentication.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/CyberForce.dir/view/Authentication.cpp.obj"
 	C:\Users\Admin\Downloads\i686-15.2.0-release-mcf-dwarf-ucrt-rt_v13-rev0\mingw32\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/CyberForce.dir/view/Authentication.cpp.obj -MF CMakeFiles\CyberForce.dir\view\Authentication.cpp.obj.d -o CMakeFiles\CyberForce.dir\view\Authentication.cpp.obj -c C:\Users\Admin\Desktop\CyberForce\view\Authentication.cpp
 
 CMakeFiles/CyberForce.dir/view/Authentication.cpp.i: cmake_force
@@ -165,7 +180,7 @@ CMakeFiles/CyberForce.dir/view/Menu.cpp.obj: CMakeFiles/CyberForce.dir/flags.mak
 CMakeFiles/CyberForce.dir/view/Menu.cpp.obj: CMakeFiles/CyberForce.dir/includes_CXX.rsp
 CMakeFiles/CyberForce.dir/view/Menu.cpp.obj: C:/Users/Admin/Desktop/CyberForce/view/Menu.cpp
 CMakeFiles/CyberForce.dir/view/Menu.cpp.obj: CMakeFiles/CyberForce.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/CyberForce.dir/view/Menu.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/CyberForce.dir/view/Menu.cpp.obj"
 	C:\Users\Admin\Downloads\i686-15.2.0-release-mcf-dwarf-ucrt-rt_v13-rev0\mingw32\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/CyberForce.dir/view/Menu.cpp.obj -MF CMakeFiles\CyberForce.dir\view\Menu.cpp.obj.d -o CMakeFiles\CyberForce.dir\view\Menu.cpp.obj -c C:\Users\Admin\Desktop\CyberForce\view\Menu.cpp
 
 CMakeFiles/CyberForce.dir/view/Menu.cpp.i: cmake_force
@@ -180,7 +195,7 @@ CMakeFiles/CyberForce.dir/analyze/PasswordAnalyzer.cpp.obj: CMakeFiles/CyberForc
 CMakeFiles/CyberForce.dir/analyze/PasswordAnalyzer.cpp.obj: CMakeFiles/CyberForce.dir/includes_CXX.rsp
 CMakeFiles/CyberForce.dir/analyze/PasswordAnalyzer.cpp.obj: C:/Users/Admin/Desktop/CyberForce/analyze/PasswordAnalyzer.cpp
 CMakeFiles/CyberForce.dir/analyze/PasswordAnalyzer.cpp.obj: CMakeFiles/CyberForce.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/CyberForce.dir/analyze/PasswordAnalyzer.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/CyberForce.dir/analyze/PasswordAnalyzer.cpp.obj"
 	C:\Users\Admin\Downloads\i686-15.2.0-release-mcf-dwarf-ucrt-rt_v13-rev0\mingw32\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/CyberForce.dir/analyze/PasswordAnalyzer.cpp.obj -MF CMakeFiles\CyberForce.dir\analyze\PasswordAnalyzer.cpp.obj.d -o CMakeFiles\CyberForce.dir\analyze\PasswordAnalyzer.cpp.obj -c C:\Users\Admin\Desktop\CyberForce\analyze\PasswordAnalyzer.cpp
 
 CMakeFiles/CyberForce.dir/analyze/PasswordAnalyzer.cpp.i: cmake_force
@@ -195,7 +210,7 @@ CMakeFiles/CyberForce.dir/view/Password.cpp.obj: CMakeFiles/CyberForce.dir/flags
 CMakeFiles/CyberForce.dir/view/Password.cpp.obj: CMakeFiles/CyberForce.dir/includes_CXX.rsp
 CMakeFiles/CyberForce.dir/view/Password.cpp.obj: C:/Users/Admin/Desktop/CyberForce/view/Password.cpp
 CMakeFiles/CyberForce.dir/view/Password.cpp.obj: CMakeFiles/CyberForce.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/CyberForce.dir/view/Password.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/CyberForce.dir/view/Password.cpp.obj"
 	C:\Users\Admin\Downloads\i686-15.2.0-release-mcf-dwarf-ucrt-rt_v13-rev0\mingw32\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/CyberForce.dir/view/Password.cpp.obj -MF CMakeFiles\CyberForce.dir\view\Password.cpp.obj.d -o CMakeFiles\CyberForce.dir\view\Password.cpp.obj -c C:\Users\Admin\Desktop\CyberForce\view\Password.cpp
 
 CMakeFiles/CyberForce.dir/view/Password.cpp.i: cmake_force
@@ -212,6 +227,7 @@ CyberForce_OBJECTS = \
 "CMakeFiles/CyberForce.dir/view/Banner.cpp.obj" \
 "CMakeFiles/CyberForce.dir/view/Mainview.cpp.obj" \
 "CMakeFiles/CyberForce.dir/detection/UrlScanner.cpp.obj" \
+"CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.obj" \
 "CMakeFiles/CyberForce.dir/view/Phishing.cpp.obj" \
 "CMakeFiles/CyberForce.dir/view/Authentication.cpp.obj" \
 "CMakeFiles/CyberForce.dir/view/Menu.cpp.obj" \
@@ -225,6 +241,7 @@ CyberForce.exe: CMakeFiles/CyberForce.dir/main.cpp.obj
 CyberForce.exe: CMakeFiles/CyberForce.dir/view/Banner.cpp.obj
 CyberForce.exe: CMakeFiles/CyberForce.dir/view/Mainview.cpp.obj
 CyberForce.exe: CMakeFiles/CyberForce.dir/detection/UrlScanner.cpp.obj
+CyberForce.exe: CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.obj
 CyberForce.exe: CMakeFiles/CyberForce.dir/view/Phishing.cpp.obj
 CyberForce.exe: CMakeFiles/CyberForce.dir/view/Authentication.cpp.obj
 CyberForce.exe: CMakeFiles/CyberForce.dir/view/Menu.cpp.obj
@@ -236,7 +253,7 @@ CyberForce.exe: C:/vcpkg/installed/x86-mingw-static/debug/lib/libzlibd.a
 CyberForce.exe: CMakeFiles/CyberForce.dir/linkLibs.rsp
 CyberForce.exe: CMakeFiles/CyberForce.dir/objects1.rsp
 CyberForce.exe: CMakeFiles/CyberForce.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable CyberForce.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable CyberForce.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\CyberForce.dir\link.txt --verbose=$(VERBOSE)
 	C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file C:/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/Users/Admin/Desktop/CyberForce/cmake-build-debug/CyberForce.exe -installedDir C:/vcpkg/installed/x86-mingw-static/debug/bin -OutVariable out
 

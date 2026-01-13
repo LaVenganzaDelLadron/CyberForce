@@ -84,12 +84,12 @@ clean: CMakeFiles/CyberForce.dir/clean
 CMakeFiles/CyberForce.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\CyberForce.dir\build.make CMakeFiles/CyberForce.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\CyberForce.dir\build.make CMakeFiles/CyberForce.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10 "Built target CyberForce"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11 "Built target CyberForce"
 .PHONY : CMakeFiles/CyberForce.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/CyberForce.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles 10
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles 11
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/CyberForce.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles 0
 .PHONY : CMakeFiles/CyberForce.dir/rule
@@ -101,7 +101,7 @@ CyberForce: CMakeFiles/CyberForce.dir/rule
 # codegen rule for target.
 CMakeFiles/CyberForce.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\CyberForce.dir\build.make CMakeFiles/CyberForce.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10 "Finished codegen for target CyberForce"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Admin\Desktop\CyberForce\cmake-build-debug\CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11 "Finished codegen for target CyberForce"
 .PHONY : CMakeFiles/CyberForce.dir/codegen
 
 # clean rule for target.

@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
   "CMakeFiles/CyberForce.dir/analyze/PasswordAnalyzer.cpp.obj"
   "CMakeFiles/CyberForce.dir/analyze/PasswordAnalyzer.cpp.obj.d"
+  "CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.obj"
+  "CMakeFiles/CyberForce.dir/detection/NetworkSecurityMonitor.cpp.obj.d"
   "CMakeFiles/CyberForce.dir/detection/UrlScanner.cpp.obj"
   "CMakeFiles/CyberForce.dir/detection/UrlScanner.cpp.obj.d"
   "CMakeFiles/CyberForce.dir/main.cpp.obj"
