@@ -58,6 +58,7 @@ INTEGRITY|WARN|2026-01-14 04:37:23|CMakeLists.txt missing
 INTEGRITY|WARN|2026-01-14 04:37:23|main.cpp missing
 INTEGRITY|WARN|2026-01-14 04:37:23|view/Authentication.cpp missing
 INTEGRITY|WARN|2026-01-14 04:37:23|view/Menu.cpp missing
+<<<<<<< HEAD
 PORT_SCAN|INFO|2026-01-14 15:17:29|192.168.1.8:135 open risk=MEDIUM
 PORT_SCAN|INFO|2026-01-14 15:17:29|192.168.1.8:139 open risk=MEDIUM
 PORT_SCAN|INFO|2026-01-14 15:17:29|192.168.1.8:445 open risk=CRITICAL
@@ -73,3 +74,5 @@ INTEGRITY|WARN|2026-01-14 15:24:51|main.cpp missing
 INTEGRITY|CRITICAL|2026-01-14 15:24:51|users.json hash mismatch
 INTEGRITY|WARN|2026-01-14 15:24:51|view/Authentication.cpp missing
 INTEGRITY|WARN|2026-01-14 15:24:51|view/Menu.cpp missing
+=======
+>>>>>>> origin/master
