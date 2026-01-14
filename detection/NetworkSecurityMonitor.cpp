@@ -13,16 +13,17 @@
 #include <iomanip>
 #include <cstring>
 #include <ctime>
-
+#include <iostream>
 #include <winsock2.h>
 #include <ws2tcpip.h>
 #include <iphlpapi.h>
-#include <bcrypt.h>
 
 #pragma comment(lib, "Ws2_32.lib")
 #pragma comment(lib, "Iphlpapi.lib")
 #pragma comment(lib, "Bcrypt.lib")
 
+
+using namespace std;
 using json = nlohmann::json;
 
 namespace {
@@ -66,15 +67,19 @@ void NetworkSecurityMonitor::run() {
     printIntegrityResults(integrity);
 }
 
+std::vector<std::string> NetworkSecurityMonitor::enumerateTargets() const {
+    std::vector<std::string> hosts;
     for (int i = 1; i <= 10; ++i) {
         hosts.push_back("192.168.1." + std::to_string(i));
     }
     return hosts;
 }
 
+std::vector<uint16_t> NetworkSecurityMonitor::portsToScan() const {
     return {22, 23, 53, 80, 123, 135, 139, 443, 445, 3306, 3389, 5432, 5900, 8080};
 }
 
+std::map<uint16_t, std::string> NetworkSecurityMonitor::portServices() const {
     return {
         {22, "SSH"}, {23, "TELNET"}, {53, "DNS"}, {80, "HTTP"}, {123, "NTP"},
         {135, "RPC"}, {139, "NetBIOS"}, {443, "HTTPS"}, {445, "SMB"},
@@ -82,6 +87,7 @@ void NetworkSecurityMonitor::run() {
     };
 }
 
+std::string NetworkSecurityMonitor::riskForPort(uint16_t port) const {
     switch (port) {
         case 3306:
         case 5432:
@@ -147,6 +153,7 @@ bool NetworkSecurityMonitor::tryConnect(const std::string &ip, uint16_t port, in
     return err == 0;
 }
 
+std::vector<NetworkSecurityMonitor::PortFinding> NetworkSecurityMonitor::performPortScan() {
     std::set<uint16_t> safePorts = {53, 80, 123, 443};
     std::vector<PortFinding> results;
     auto targets = enumerateTargets();
@@ -169,6 +176,7 @@ bool NetworkSecurityMonitor::tryConnect(const std::string &ip, uint16_t port, in
     return results;
 }
 
+std::string NetworkSecurityMonitor::formatMac(const unsigned char *mac, size_t len) const {
     std::ostringstream oss;
     for (size_t i = 0; i < len; ++i) {
         if (i) oss << ":";
@@ -180,6 +188,7 @@ bool NetworkSecurityMonitor::tryConnect(const std::string &ip, uint16_t port, in
     return oss.str();
 }
 
+std::string NetworkSecurityMonitor::lookupVendor(const std::string &mac) const {
     static const std::unordered_map<std::string, std::string> oui = {
         {"00:1a:79", "Cisco"},
         {"f4:5c:89", "Hewlett Packard"},
@@ -192,6 +201,7 @@ bool NetworkSecurityMonitor::tryConnect(const std::string &ip, uint16_t port, in
     return it == oui.end() ? "Unknown" : it->second;
 }
 
+std::vector<NetworkSecurityMonitor::DeviceInfo> NetworkSecurityMonitor::detectDevices() {
     std::vector<DeviceInfo> devices;
 
     MIB_IPNET_TABLE2 *table = nullptr;
@@ -266,10 +276,13 @@ std::vector<NetworkSecurityMonitor::ArpAlert> NetworkSecurityMonitor::detectArpS
     return alerts;
 }
 
+std::optional<std::string> NetworkSecurityMonitor::sha256File(const std::filesystem::path &file) const {
     if (!std::filesystem::exists(file)) return std::nullopt;
 
+    std::ifstream in(file, std::ios::binary);
     if (!in) return std::nullopt;
 
+    std::vector<unsigned char> buffer((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
 
     BCRYPT_ALG_HANDLE hAlg = nullptr;
     BCRYPT_HASH_HANDLE hHash = nullptr;
@@ -282,13 +295,14 @@ std::vector<NetworkSecurityMonitor::ArpAlert> NetworkSecurityMonitor::detectArpS
     status = BCryptGetProperty(hAlg, BCRYPT_HASH_LENGTH, reinterpret_cast<PUCHAR>(&hashLen), sizeof(DWORD), &cbData, 0);
     if (status != 0) { BCryptCloseAlgorithmProvider(hAlg, 0); return std::nullopt; }
 
-
+    std::vector<unsigned char> hashObject(objLen);
     status = BCryptCreateHash(hAlg, &hHash, hashObject.data(), objLen, nullptr, 0, 0);
     if (status != 0) { BCryptCloseAlgorithmProvider(hAlg, 0); return std::nullopt; }
 
     status = BCryptHashData(hHash, buffer.data(), static_cast<ULONG>(buffer.size()), 0);
     if (status != 0) { BCryptDestroyHash(hHash); BCryptCloseAlgorithmProvider(hAlg, 0); return std::nullopt; }
 
+    std::vector<unsigned char> hash(hashLen);
     status = BCryptFinishHash(hHash, hash.data(), hashLen, 0);
     BCryptDestroyHash(hHash);
     BCryptCloseAlgorithmProvider(hAlg, 0);
@@ -297,6 +311,7 @@ std::vector<NetworkSecurityMonitor::ArpAlert> NetworkSecurityMonitor::detectArpS
     return toHex(hash);
 }
 
+std::vector<std::filesystem::path> NetworkSecurityMonitor::criticalFiles() const {
     return {
         "CMakeLists.txt",
         "main.cpp",
@@ -306,6 +321,7 @@ std::vector<NetworkSecurityMonitor::ArpAlert> NetworkSecurityMonitor::detectArpS
     };
 }
 
+std::vector<NetworkSecurityMonitor::IntegrityFinding> NetworkSecurityMonitor::checkIntegrity() {
     json baseline = loadJson(baselineFile_, json::object({{"hashes", json::object()}}));
     auto &hashes = baseline["hashes"];
     bool baselineChanged = false;
