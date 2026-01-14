@@ -7,6 +7,10 @@
         {
             "password": "epson123",
             "username": "epson"
+        },
+        {
+            "password": "LetMeIn!=123",
+            "username": "admin"
         }
     ]
 }

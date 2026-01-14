@@ -33,25 +33,28 @@ Menu::Menu() {
                 Phishing();
                 break;
             case 2:
-                {
-                    NetworkSecurityMonitor monitor;
-                    monitor.run();
-                }
+            {
+                NetworkSecurityMonitor monitor;
+                monitor.run();
+            }
                 break;
             case 3:
                 Password();
                 break;
-            case 4:
-                exit(0);
-
+            case 4: {
+                string isExit;
+                cout << "Are you sure you want to exit: Y/n: ";
+                cin >> isExit;
+                if (isExit == "Y" || isExit == "y") {
+                    exit(0);
+                }
+            }
         }
 
 
 
 
     }
-
-
 
 
 
